@@ -30,7 +30,8 @@
         [
           { name: 'id', type: 'integer' },
           { name: 'name' },
-          { name: 'email' }
+          { name: 'email' },
+          { name: 'username' }
         ]
       end
     }
